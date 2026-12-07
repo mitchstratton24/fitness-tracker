@@ -2,6 +2,8 @@
 
 Shared web app (PWA-ready) for you and your fiancée.
 
+https://mitchstratton24.github.io/fitness-tracker/
+
 ## MVP Features
 - Workout logging
 - Nutrition tracking (calories, macros, water)
